@@ -8,3 +8,6 @@
 
 # old builds created by batch files
 old/
+
+# misc files
+\!*.bat
